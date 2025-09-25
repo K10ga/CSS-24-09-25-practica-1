@@ -16,3 +16,27 @@
 .text-rojo{
     color: red;
 }
+.titulo-importante {
+  font-family: "Times New Roman", serif;
+  font-size: 4em;
+
+  font-style: italic;
+}
+.titulo-Secundario {
+  font-family: "Arial", serif;
+  font-size: 4em;
+
+  font-style: italic;
+}
+.titulo-Tersario {
+  font-family: "Calibri", serif;
+  font-size: 4em;
+ 
+  font-style: italic;
+}
+.titulo-Cuarto {
+  font-family: "Times New Roman", serif;
+  font-size: 4em;
+
+  font-style: italic;
+}
